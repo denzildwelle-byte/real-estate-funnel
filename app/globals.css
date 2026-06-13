@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Brand hooks — map these to the client's CSS palette when it lands. */
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-primary: #2563eb; /* Figma "Next" button blue */
+}
+
+html, body { background: var(--color-bg); }
+
+/* Subtle scrollbar for the horizontal board on desktop. */
+.board-scroll { scrollbar-width: thin; scrollbar-color: #cbd5e1 transparent; }
+.board-scroll::-webkit-scrollbar { height: 10px; }
+.board-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
